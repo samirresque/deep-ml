@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:51:27.903Z",
+  "generated_at": "2026-12-01T07:01:29.438Z",
   "items": {
     "math:30": {
       "kind": "math",
@@ -787,6 +787,19 @@
       "last_pushed_at": "2026-12-01T06:51:26.193Z",
       "language": "python",
       "lines": 9
+    },
+    "problem:1325": {
+      "kind": "problem",
+      "id": "1325",
+      "title": "Your First Gradient with jax.grad",
+      "difficulty": "easy",
+      "category": "Jax",
+      "url": "https://www.deep-ml.com/problems/1325",
+      "path": "problems/1325-your-first-gradient-with-jax-grad",
+      "first_solved_at": "2026-12-01T07:01:28.406Z",
+      "last_pushed_at": "2026-12-01T07:01:28.406Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
