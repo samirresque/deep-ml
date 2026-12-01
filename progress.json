@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:01:29.438Z",
+  "generated_at": "2026-12-01T08:16:49.312Z",
   "items": {
     "math:30": {
       "kind": "math",
@@ -800,6 +800,19 @@
       "last_pushed_at": "2026-12-01T07:01:28.406Z",
       "language": "python",
       "lines": 8
+    },
+    "problem:1326": {
+      "kind": "problem",
+      "id": "1326",
+      "title": "Multi-Parameter Gradients with argnums",
+      "difficulty": "medium",
+      "category": "Jax",
+      "url": "https://www.deep-ml.com/problems/1326",
+      "path": "problems/1326-multi-parameter-gradients-with-argnums",
+      "first_solved_at": "2026-12-01T08:16:48.096Z",
+      "last_pushed_at": "2026-12-01T08:16:48.096Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
