@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:23:07.317Z",
+  "generated_at": "2026-12-01T09:37:46.481Z",
   "items": {
     "math:30": {
       "kind": "math",
@@ -837,6 +837,19 @@
       "path": "problems/1328-vectorizing-with-jax-vmap",
       "first_solved_at": "2026-12-01T09:23:06.248Z",
       "last_pushed_at": "2026-12-01T09:23:06.248Z",
+      "language": "python",
+      "lines": 12
+    },
+    "problem:1329": {
+      "kind": "problem",
+      "id": "1329",
+      "title": "Random Numbers the JAX Way: PRNG Keys",
+      "difficulty": "medium",
+      "category": "Jax",
+      "url": "https://www.deep-ml.com/problems/1329",
+      "path": "problems/1329-random-numbers-the-jax-way-prng-keys",
+      "first_solved_at": "2026-12-01T09:37:45.361Z",
+      "last_pushed_at": "2026-12-01T09:37:45.361Z",
       "language": "python",
       "lines": 12
     }
